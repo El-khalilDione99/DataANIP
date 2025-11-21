@@ -1,0 +1,52 @@
+code,name
+abr,"Adolescent Birth Rate (births per 1,000 women ages 15-19)"
+assets,Assets (%)
+child_mortality,Child mortality (%)
+co2_prod,Carbon dioxide emissions per capita (production) (tonnes)
+coef_ineq,Coefficient of human inequality
+cooking_fuel,Cooking fuel (%)
+diff_hdi_phdi,Difference from HDI value (%)
+drinking_water,Drinking water (%)
+electricity,Electricity (%)
+eys,Expected Years of Schooling (years)
+eys_f,"Expected Years of Schooling, female (years)"
+eys_m,"Expected Years of Schooling, male (years)"
+gdi,Gender Development Index (value)
+gdi_group,GDI Group
+gii,Gender Inequality Index (value)
+gii_rank,GII Rank
+gni_pc_f,"Gross National Income Per Capita, female (2021 PPP$)"
+gni_pc_m,"Gross National Income Per Capita, male (2021 PPP$)"
+gnipc,Gross National Income Per Capita (2021 PPP$)
+hdi,Human Development Index (value)
+hdi_f,HDI female
+hdi_m,HDI male
+hdi_rank,HDI Rank
+housing,Housing (%)
+ihdi,Inequality-adjusted Human Development Index (value)
+ineq_edu,Inequality in eduation
+ineq_inc,Inequality in income
+ineq_le,Inequality in life expectancy
+le,Life Expectancy at Birth (years)
+le_f,"Life Expectancy at Birth, female (years)"
+le_m,"Life Expectancy at Birth, male (years)"
+lfpr_f,"Labour force participation rate, female (% ages 15 and older)"
+lfpr_m,"Labour force participation rate, male (% ages 15 and older)"
+loss,Overall loss (%)
+mf,Material footprint per capita (tonnes)
+mmr,"Maternal Mortality Ratio (deaths per 100,000 live births)"
+mpi_value,MPI Value (Range: 0 to 1)
+mys,Mean Years of Schooling (years)
+mys_f,"Mean Years of Schooling, female (years)"
+mys_m,"Mean Years of Schooling, male (years)"
+nutrition,Nutrition (%)
+phdi,Planetary pressures–adjusted Human Development Index (value)
+pop_total,"Population, total (millions)"
+pr_f,"Share of seats in parliament, female (% held by women)"
+pr_m,"Share of seats in parliament, male (% held by men)"
+rankdiff_hdi_phdi,Difference from HDI rank
+sanitation,Sanitation (%)
+school_attendance,School attendance (%)
+se_f,"Population with at least some secondary education, female (% ages 25 and older)"
+se_m,"Population with at least some secondary education, male (% ages 25 and older)"
+years_of_schooling,Years of schooling (%)
